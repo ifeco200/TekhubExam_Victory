@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website information -->
+    <title>FREQUENCY</title>
+    <meta name="description" content="frequency websites.">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Social media sharing information -->
+    <meta property="og:title" content="frequency">
+    <meta property="og:description" content="frequency ">
+    <meta property="og:type" content="website">
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Connect JavaScript file -->
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <!-- Website logo -->
+            <div id="home">
+                <img src="Assets/brand/logo-reference.png" alt="">
+            </div>
+
+        <!-- Hamburger menu button -->
+        <button
+            class="hamburger"
+            id="hamburger"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-menu">
+
+            <!-- Hamburger character -->
+            &#9776;
+
+        </button>
+
+        <!-- Navigation links -->
+        <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
+
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#shop" class="nav-link">Shop</a>
+            <a href="#speakers"  class="nav-link">Speakers</a>
+            <a href="#accessories" class="nav-link">Accessories</a>
+            <a href="#reviews" class="nav-links">Reviews</a>
+            <a href="#contact" class="nav-link">Contact</a>
+
+        </nav>
+
+            <!-- ADD to cart buuton -->
+             <div class="add">
+            <img src="Assets/icons/cart.png"
+
+             </div>
+             <button class="shop">Shop
+    </header>
+
+<!-- 
+    <! ================= MAIN CONTENT ================= -->
+    <!-- <main>
+
+        <!HERO SECTION -->
+        <section class="hero" id="home">
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="section about" id="about">
+
+           
+
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+       
+    <div class="product-container">
+
+        <!-- PRODUCT ONE -->
+        <article class="product-card">
+
+            <img src="assets/images/product1.jpg"
+                 alt="Running shoes"
+                 class="product-image">
+
+            <div class="product-info">
+
+                <h3>Running Shoes</h3>
+
+                <p class="product-description">
+                    Comfortable everyday running shoes.
+                </p>
+
+                <p class="product-price">€50.00</p>
+
+                <button type="button"
+                        class="add-to-cart"
+                        data-id="1"
+                        data-name="Running Shoes"
+                        data-price="50">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT TWO -->
+        <article class="product-card">
+
+            <img src="assets/images/product2.jpg"
+                 alt="Wrist watch"
+                 class="product-image">
+
+            <div class="product-info">
+
+                <h3>Wrist Watch</h3>
+
+                <p class="product-description">
+                    A stylish watch for everyday use.
+                </p>
+
+                <p class="product-price">€35.00</p>
+
+                <button type="button"
+                        class="add-to-cart"
+                        data-id="2"
+                        data-name="Wrist Watch"
+                        data-price="35">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT THREE -->
+        <article class="product-card">
+
+            <img src="assets/images/product3.jpg"
+                 alt="Women's handbag"
+                 class="product-image">
+
+            <div class="product-info">
+
+                <h3>Hand Bag</h3>
+
+                <p class="product-description">
+                    A beautiful bag with a modern design.
+                </p>
+
+                <p class="product-price">€45.00</p>
+
+                <button type="button"
+                        class="add-to-cart"
+                        data-id="3"
+                        data-name="Hand Bag"
+                        data-price="45">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT FOUR -->
+        <article class="product-card">
+
+            <img src="assets/images/product4.jpg"
+                 alt="Wireless headphones"
+                 class="product-image">
+
+            <div class="product-info">
+
+                <h3>Headphones</h3>
+
+                <p class="product-description">
+                    Enjoy your favourite music anywhere.
+                </p>
+
+                <p class="product-price">€60.00</p>
+
+                <button type="button"
+                        class="add-to-cart"
+                        data-id="4"
+                        data-name="Headphones"
+                        data-price="60">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+    </div><!-- End product container -->
+
+</section>
+
+
+    </div>
+
+</section>  
+
+        
+        
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact" id="contact">
+
+            <div class="section-heading">
+
+                <h2>Contact Us</h2>
+
+                <p>Have a question? Send us a message.</p>
+
+            </div>
+
+            <!-- Contact form -->
+            <form id="contact-form">
+
+                <label for="contact-name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="contact-email">Your Email</label>
+
+                <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+
+              
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <p>&copy; 2026 MyBrand. All rights reserved.</p>
+
+    </footer> 
+
+</body>
+</html>
